@@ -1,0 +1,36 @@
+*LAPORAN LENGKAP DATA SIAP JMO*
+📅 Tanggal: 26-11-2025 00:49
+📂 Sumber: HASIL_RUN_2025-11-26_00-37-41.json
+👥 Total: 2 Peserta
+==============================
+
+*1. FRENDY PRIMADANA*
+   Kpj : 21007395664
+   No Identitas : 1671082209880006
+   Jenis Kelamin : LAKI-LAKI
+   Tempat Lahir : KOTA PALEMBANG
+   Tanggal Lahir : 22-09-1988
+   Status Tebak : sukses
+   Provinsi : 
+   Alamat Potensial Tps : PERUMAHAN GRAHA PURI, CLUSTER DAMAR ,TAMAN BERMAIN ( RT 008 / RW 003 )
+   Kabupaten Kota : KOTA PANGKAL PINANG
+   Kecamatan : GABEK
+   Desa : SELINDUNG
+    Waktu Sukses : 2025-11-26 00:38:05
+--------------------
+*2. THERESA DEVINA SILALAHI*
+   Kpj : 21007395565
+   No Identitas : 3174065206950004
+   Jenis Kelamin : PEREMPUAN
+   Tempat Lahir : JA****A
+   Tanggal Lahir : 12-06-1995
+   Status Tebak : tidak_ditemukan
+   Provinsi : 
+   Alamat Potensial Tps : DEPAN RUMAH RT 012 JL. MANGGA GG. H BALIM RT 012 RW 004
+   Kabupaten Kota : KOTA JAKARTA SELATAN
+   Kecamatan : CILANDAK
+   Desa : GANDARIA SELATAN
+    Waktu Sukses : 2025-11-26 00:38:32
+--------------------
+
+✅ *Laporan Selesai Dibuat Otomatis*

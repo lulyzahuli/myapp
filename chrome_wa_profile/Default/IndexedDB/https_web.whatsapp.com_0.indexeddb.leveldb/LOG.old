@@ -1,0 +1,25 @@
+2025/11/26-00:02:23.749 1f4b5 Reusing MANIFEST /home/dee/projects/project1-main/chrome_wa_profile/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/11/26-00:02:23.759 1f4b5 Recovering log #250
+2025/11/26-00:02:23.767 1f4b5 Reusing old log /home/dee/projects/project1-main/chrome_wa_profile/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000250.log 
+2025/11/26-00:02:26.130 1f4b5 Level-0 table #261: started
+2025/11/26-00:02:26.146 1f4b5 Level-0 table #261: 15799 bytes OK
+2025/11/26-00:02:26.158 1f4b5 Delete type=0 #250
+2025/11/26-00:02:26.170 1f4b5 Manual compaction at level-0 from '\x00/\x00\x00\x00' @ 72057594037927935 : 1 .. '\x000\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/26-00:02:26.645 1f4b7 Compacting 1@1 + 7@2 files
+2025/11/26-00:02:26.847 1f4b7 Generated table #262@1: 26003 keys, 2199918 bytes
+2025/11/26-00:02:26.978 1f4b7 Generated table #263@1: 2074 keys, 2154737 bytes
+2025/11/26-00:02:27.148 1f4b7 Generated table #264@1: 10388 keys, 2181481 bytes
+2025/11/26-00:02:27.375 1f4b7 Generated table #265@1: 22702 keys, 2220178 bytes
+2025/11/26-00:02:27.588 1f4b7 Generated table #266@1: 56725 keys, 2193981 bytes
+2025/11/26-00:02:27.880 1f4b7 Generated table #267@1: 106156 keys, 2257493 bytes
+2025/11/26-00:02:28.001 1f4b7 Generated table #268@1: 46469 keys, 993199 bytes
+2025/11/26-00:02:28.001 1f4b7 Compacted 1@1 + 7@2 files => 14200987 bytes
+2025/11/26-00:02:28.005 1f4b7 compacted to: files[ 0 0 7 0 0 0 0 ]
+2025/11/26-00:02:28.006 1f4b7 Delete type=2 #254
+2025/11/26-00:02:28.006 1f4b7 Delete type=2 #253
+2025/11/26-00:02:28.006 1f4b7 Delete type=2 #261
+2025/11/26-00:02:28.007 1f4b7 Delete type=2 #256
+2025/11/26-00:02:28.007 1f4b7 Delete type=2 #252
+2025/11/26-00:02:28.007 1f4b7 Delete type=2 #257
+2025/11/26-00:02:28.007 1f4b7 Delete type=2 #255
+2025/11/26-00:02:28.007 1f4b7 Delete type=2 #258

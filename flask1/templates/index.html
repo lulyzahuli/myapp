@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Client</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #f4f4f4;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    input, button {
+      display: block;
+      margin: 10px 0;
+      width: 100%;
+      padding: 8px;
+    }
+    .success { color: green; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+  <h2>Form Client</h2>
+  <form method="POST">
+    <label>Client ID:</label>
+    <input type="text" name="client_id" required>
+    
+    <label>Token:</label>
+    <input type="text" name="token" required>
+    
+    <label>Angka Awal:</label>
+    <input type="number" name="angka_awal" required>
+    
+    <button type="submit">Mulai</button>
+  </form>
+
+  {% if success %}
+    <p class="success">{{ success }}</p>
+  {% endif %}
+  {% if error %}
+    <p class="error">{{ error }}</p>
+  {% endif %}
+</body>
+</html>

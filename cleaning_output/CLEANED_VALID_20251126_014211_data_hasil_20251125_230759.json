@@ -1,0 +1,44 @@
+[
+  {
+    "kpj": "21007395664",
+    "no_identitas": "1671082209880006",
+    "Nama Pemilih": "FRENDY PRIMADANA",
+    "jenis_kelamin": "LAKI-LAKI",
+    "Tempat_Lahir": "KOTA PALEMBANG",
+    "Tanggal_Lahir": "22-09-1988",
+    "Status_Tebak": "sukses",
+    "Provinsi": "",
+    "Alamat_Potensial_TPS": "PERUMAHAN GRAHA PURI, CLUSTER DAMAR ,TAMAN BERMAIN ( RT 008 / RW 003 )",
+    "Kabupaten_Kota": "KOTA PANGKAL PINANG",
+    "Kecamatan": "GABEK",
+    "Desa": "SELINDUNG"
+  },
+  {
+    "kpj": "21007395565",
+    "no_identitas": "3174065206950004",
+    "Nama Pemilih": "THERESA DEVINA SILALAHI",
+    "jenis_kelamin": "PEREMPUAN",
+    "Tempat_Lahir": "JA****A",
+    "Tanggal_Lahir": "12-06-1995",
+    "Status_Tebak": "tidak_ditemukan",
+    "Provinsi": "",
+    "Alamat_Potensial_TPS": "DEPAN RUMAH RT 012 JL. MANGGA GG. H BALIM RT 012 RW 004",
+    "Kabupaten_Kota": "KOTA JAKARTA SELATAN",
+    "Kecamatan": "CILANDAK",
+    "Desa": "GANDARIA SELATAN"
+  },
+  {
+    "kpj": "21007395490",
+    "no_identitas": "1271064610880003",
+    "Nama Pemilih": "KENCANA WULAN SARI",
+    "jenis_kelamin": "PEREMPUAN",
+    "Tempat_Lahir": "KOTA MEDAN",
+    "Tanggal_Lahir": "06-10-1988",
+    "Status_Tebak": "sukses",
+    "Provinsi": "",
+    "Alamat_Potensial_TPS": "Jln.Karya Bakti Gg. Pusaka.",
+    "Kabupaten_Kota": "KOTA MEDAN",
+    "Kecamatan": "MEDAN DELI",
+    "Desa": "TANJUNG MULYA"
+  }
+]

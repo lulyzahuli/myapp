@@ -1,0 +1,9 @@
+# Paling akurat (biasanya):
+sb.wait_for_url_contains("/dashboard", timeout=60)
+
+# Atau kalau gak ada /dashboard:
+sb.wait_for_element_visible("div.sidebar", timeout=60)
+# atau
+sb.wait_for_element_visible("a:contains('Mutasi Data')", timeout=60)
+# atau
+sb.wait_for_element_visible("span:contains('Selamat Datang')", timeout=60)

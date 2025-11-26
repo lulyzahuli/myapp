@@ -1,0 +1,16 @@
+*LAPORAN LENGKAP DATA SIAP JMO*
+📅 Tanggal: 26-11-2025 00:45
+📂 Sumber: HASIL_RUN_2025-11-26_00-37-41.json
+👥 Total: 2 Peserta
+==============================
+
+*1. FRENDY PRIMADANA*
+   NIK : 1671082209880006
+   KPJ : 21007395664
+--------------------
+*2. THERESA DEVINA SILALAHI*
+   NIK : 3174065206950004
+   KPJ : 21007395565
+--------------------
+
+✅ *Laporan Selesai Dibuat Otomatis*

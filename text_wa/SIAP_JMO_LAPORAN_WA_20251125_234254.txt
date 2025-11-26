@@ -1,0 +1,103 @@
+LAPORAN LENGKAP DATA SIAP JMO
+Total Data: 5 orang
+Dibuat pada: 25 November 2025, pukul 23:42:54
+Sumber: SEMUA_SIAP_JMO_SEKALI_JALAN.json
+======================================================================
+
+1. ARIF
+--------------------------------------------------
+   Kpj : 17016682563
+   No Identitas : 3323021801890003
+   Nama Pemilih : ARIF
+   Jenis Kelamin : LAKI-LAKI
+   Tempat Lahir : TE*******G
+   Tanggal Lahir : 18-01-1989
+   Status Tebak : tidak_ditemukan
+   Provinsi : 
+   Alamat Potensial Tps : DRONO RT 01 RW 03 DRONO
+   Kabupaten Kota : TEMANGGUNG
+   Kecamatan : TEMBARAK
+   Desa : DRONO
+    Waktu Sukses : 2025-11-24 16:53:57
+    No Urut : 1
+
+════════════════════════════════════════════════════════════
+
+2. TATIK ANAWATI
+--------------------------------------------------
+   Kpj : 17016682472
+   No Identitas : 3323054307930001
+   Nama Pemilih : TATIK ANAWATI
+   Jenis Kelamin : PEREMPUAN
+   Tempat Lahir : MA*****G
+   Tanggal Lahir : 03-07-1993
+   Status Tebak : tidak_ditemukan
+   Provinsi : 
+   Alamat Potensial Tps : Rumah Bapak Andi Rt 03 Rw 04 Batur Tugel
+   Kabupaten Kota : TEMANGGUNG
+   Kecamatan : KALORAN
+   Desa : KWARAKAN
+    Waktu Sukses : 2025-11-24 16:54:29
+    No Urut : 2
+
+════════════════════════════════════════════════════════════
+
+3. MUHAMMAD KHOIRUL ANWAR
+--------------------------------------------------
+   Kpj : 17016682399
+   No Identitas : 3323152009930001
+   Nama Pemilih : MUHAMMAD KHOIRUL ANWAR
+   Jenis Kelamin : LAKI-LAKI
+   Tempat Lahir : TE*******G
+   Tanggal Lahir : 20-09-1993
+   Status Tebak : tidak_ditemukan
+   Provinsi : 
+   Alamat Potensial Tps : Baitul Mal Dusun Kuweron
+   Kabupaten Kota : TEMANGGUNG
+   Kecamatan : SELOPAMPANG
+   Desa : KACEPIT
+    Waktu Sukses : 2025-11-24 16:54:45
+    No Urut : 3
+
+════════════════════════════════════════════════════════════
+
+4. FRENDY PRIMADANA
+--------------------------------------------------
+   Kpj : 21007395664
+   No Identitas : 1671082209880006
+   Nama Pemilih : FRENDY PRIMADANA
+   Jenis Kelamin : LAKI-LAKI
+   Tempat Lahir : KOTA PALEMBANG
+   Tanggal Lahir : 22-09-1988
+   Status Tebak : sukses
+   Provinsi : 
+   Alamat Potensial Tps : PERUMAHAN GRAHA PURI, CLUSTER DAMAR ,TAMAN BERMAIN ( RT 008 / RW 003 )
+   Kabupaten Kota : KOTA PANGKAL PINANG
+   Kecamatan : GABEK
+   Desa : SELINDUNG
+    Waktu Sukses : 2025-11-25 23:42:02
+    No Urut : 4
+
+════════════════════════════════════════════════════════════
+
+5. THERESA DEVINA SILALAHI
+--------------------------------------------------
+   Kpj : 21007395565
+   No Identitas : 3174065206950004
+   Nama Pemilih : THERESA DEVINA SILALAHI
+   Jenis Kelamin : PEREMPUAN
+   Tempat Lahir : JA****A
+   Tanggal Lahir : 12-06-1995
+   Status Tebak : tidak_ditemukan
+   Provinsi : 
+   Alamat Potensial Tps : DEPAN RUMAH RT 012 JL. MANGGA GG. H BALIM RT 012 RW 004
+   Kabupaten Kota : KOTA JAKARTA SELATAN
+   Kecamatan : CILANDAK
+   Desa : GANDARIA SELATAN
+    Waktu Sukses : 2025-11-25 23:42:29
+    No Urut : 5
+
+════════════════════════════════════════════════════════════
+
+SELESAI - Total 5 orang berhasil diverifikasi & siap JMO!
+Tanggal cetak: 25/11/2025 23:42:54

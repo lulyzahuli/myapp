@@ -1,0 +1,22 @@
+*LAPORAN LENGKAP DATA SIAP JMO*
+📅 Tanggal: 26-11-2025 02:43
+📂 Sumber: HASIL_RUN_2025-11-26_02-40-26.json
+👥 Total: 1 Peserta
+==============================
+
+1. MUSLIM
+   Kpj : 22014517183
+   No Identitas : 3216221808770001
+   Jenis Kelamin : LAKI-LAKI
+   Tempat Lahir : BE***I
+   Tanggal Lahir : 18-08-1977
+   Status Tebak : tidak_ditemukan
+   Provinsi : 
+   Alamat Potensial Tps : KP. CIJATI LEBAK RT/RW 002/003 DEKAT MAJLIS TALIM CIJATI LEBAK
+   Kabupaten Kota : BEKASI
+   Kecamatan : CIBARUSAH
+   Desa : SIRNAJATI
+    Waktu Sukses : 2025-11-26 02:40:52
+--------------------
+
+✅ *Laporan Selesai Dibuat Otomatis*

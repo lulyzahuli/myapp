@@ -1,0 +1,44 @@
+[
+  {
+    "kpj": "21007395953",
+    "no_identitas": "5102042808590001",
+    "Nama Pemilih": "I WAYAN TORKIANA BE",
+    "jenis_kelamin": "LAKI-LAKI",
+    "Tempat_Lahir": "BR KU**H KA*A",
+    "Tanggal_Lahir": "28-08-1959",
+    "Status_Tebak": "pola_salah",
+    "Provinsi": "",
+    "Alamat_Potensial_TPS": "balai Banjar kutuh kaja",
+    "Kabupaten_Kota": "TABANAN",
+    "Kecamatan": "KERAMBITAN",
+    "Desa": "SAMSAM"
+  },
+  {
+    "kpj": "21007395664",
+    "no_identitas": "1671082209880006",
+    "Nama Pemilih": "FRENDY PRIMADANA",
+    "jenis_kelamin": "LAKI-LAKI",
+    "Tempat_Lahir": "KOTA PALEMBANG",
+    "Tanggal_Lahir": "22-09-1988",
+    "Status_Tebak": "sukses",
+    "Provinsi": "",
+    "Alamat_Potensial_TPS": "PERUMAHAN GRAHA PURI, CLUSTER DAMAR ,TAMAN BERMAIN ( RT 008 / RW 003 )",
+    "Kabupaten_Kota": "KOTA PANGKAL PINANG",
+    "Kecamatan": "GABEK",
+    "Desa": "SELINDUNG"
+  },
+  {
+    "kpj": "21007395656",
+    "no_identitas": "1971010710870005",
+    "Nama Pemilih": "FERDIANTO",
+    "jenis_kelamin": "LAKI-LAKI",
+    "Tempat_Lahir": "PA**********G",
+    "Tanggal_Lahir": "07-10-1987",
+    "Status_Tebak": "tidak_ditemukan",
+    "Provinsi": "",
+    "Alamat_Potensial_TPS": "JL. MUSTIKA  II (SMK PGRI)",
+    "Kabupaten_Kota": "KOTA PANGKAL PINANG",
+    "Kecamatan": "BUKITINTAN",
+    "Desa": "SEMABUNG LAMA"
+  }
+]
